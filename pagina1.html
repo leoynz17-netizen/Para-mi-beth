@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>cartita para mi beth</title>
+      
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  
+    
+  <meta name="keywords" content="html, css, javascript, etc" />
+  <meta name="description" content="cartita" />
+  <meta name="author" content="rafa" />
+  
+  <link rel="stylesheet" href="./estilos.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <audio class="music" loop> 
+    
+    <source src="./fondo.mp3" type="audio/mp3" autoplay="true"> 
+    
+    Tu navegador no soporta la reproducción de audio. 
+  
+  </audio> 
+
+<div class="hoja-decorada">
+<h1 class="mensaje"> Para mi beth, mi niña hermosa &#9829;</h1>
+  <p class="mensaje">Para mi ha sido increible este tiempo contigo, increible porque nunca pense que ese simple mensaje llegaria a volverse algo tan significativo para mi... Porque te llegue a conocer a ti, supongo que es cierto lo que dicen acerca que las mejores cosas vienen sin previo aviso, te conoci y en tan poco tiempo siento que eres lo unico que necesito, quiero estar siempre contigo porque te amo tanto que los tiempos que paso sin ti se han vuelto tan vacios que me desespero por volver a estar contigo. <br><br>
+
+"Podrá nublarse el sol eternamente;<br>
+podrá secarse en un instante el mar;<br>
+podrá romperse el eje de la tierra<br>
+como un débil cristal.<br><br>
+¡Todo sucederá! Podrá la muerte<br>
+cubrirme con su fúnebre crespón;<br>
+pero jamás en mí podrá apagarse<br>
+la llama de tu amor." - Gustavo Adolfo Bécquer <br><br>
+
+Quiero un futuro contigo y incluso en el lecho de mi muerte haberme ido feliz al saber que estuve con la mujer de mi vida, con la mujer que amo con todo mi ser y quiero apoyarte en todo lo que hagas, quiero ser tu compañero de vida, tu amigo, tu amante y estar siempre para ti. Gracias por estar conmigo, te amo con todo mi corazon mi amor preciosa y quiero pasar el resto de mi vida contigo... Me esforzare por ello y me asegurare de hacerte feliz porque tu felicidad se ha vuelto mi felicidad mi princesa hermosa<br><br>
+
+att: alguien que te ama con todo su corazon.
+</p>
+</div>
+
+<script> 
+
+let musica = document.querySelector(".music"); 
+
+function playAudio() { 
+  
+  musica.play().catch(error => { console.log('La reproducción automática fue bloqueada. Iniciando manualmente...'); }); 
+
+} 
+
+playAudio(); 
+
+document.body.addEventListener('click', () => { 
+  
+  if (musica.paused) { 
+    
+    playAudio(); 
+  
+} 
+});
+
+</script>
+
+</body>
+</html>
